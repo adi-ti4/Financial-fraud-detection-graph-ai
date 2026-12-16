@@ -1,0 +1,15 @@
+Folder structure
+
+financial-fraud-detection-graph-ai/
+│
+├── README.md
+├── requirements.txt
+├── notebooks/
+│   └── fraud_detection_graph_ai.ipynb
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── prediction.png
+│   └── analytics.png
+│
+└── .gitignore
